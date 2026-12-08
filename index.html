@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mocassins femme - Collection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Mocassins femme</h1>
+  <button id="cartBtn" class="cart-btn">Panier <span id="cartCount">0</span></button>
+</header>
+<main>
+  <p class="intro">Choisissez un modèle, sa couleur et vos pointures, puis ajoutez-le au panier. Envoyez ensuite votre demande de commande.</p>
+  <div id="grid" class="grid"></div>
+</main>
+
+<section id="product" class="panel hidden"></section>
+
+<section id="cart" class="panel hidden">
+  <h2>Panier</h2>
+  <div id="cartItems"></div>
+  <p class="total">Total : <strong id="cartTotal">0 FCFA</strong></p>
+  <h3>Demande de commande</h3>
+  <form id="orderForm">
+    <label>Nom complet <input name="nom" required></label>
+    <label>Téléphone / WhatsApp <input name="telephone" required></label>
+    <label>Ville / adresse de livraison <input name="adresse" required></label>
+    <label>Remarques <textarea name="remarques" rows="3"></textarea></label>
+    <button type="submit" class="primary">Envoyer la demande</button>
+    <p id="formMsg" class="msg"></p>
+  </form>
+  <p class="note">Aucun paiement en ligne : la commande est confirmée ensuite avec vous.</p>
+</section>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
